@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/badge/CVEs-50%2B-DD0000?style=flat-square"/>
   <img src="https://img.shields.io/badge/MSRC-2027_Special_Mention-0078D4?style=flat-square&logo=microsoft&logoColor=white"/>
   <img src="https://img.shields.io/badge/Google-Bug_Hunters_Leaderboard-4285F4?style=flat-square&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apple-Security_Acknowledgements-000000?style=flat-square&logo=apple&logoColor=white"/>
   <br/>
   <img alt="CRTO" src="https://img.shields.io/badge/CRTO-5B21B6?style=flat-square"/>
   <img alt="OSEP" src="https://img.shields.io/badge/OSEP-C72C42?style=flat-square"/>
