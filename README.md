@@ -33,7 +33,7 @@ I work across Active Directory, hybrid identity, Azure and Microsoft Entra ID, A
 
 Alongside client work, I conduct independent vulnerability research across **macOS, Windows Subsystem for Linux, the Linux kernel, virtualization, identity systems, cloud security, container build systems, and AI infrastructure**.
 
-My research has contributed to **50+ assigned CVEs**, including vulnerabilities in Apple operating systems, Windows Subsystem for Linux, the Linux kernel, Google security projects, Keycloak, libvirt, Docker BuildKit, Docker MCP Gateway, IBM ContextForge, and official Model Context Protocol SDKs.
+My research has contributed to **50+ assigned CVEs**, including vulnerabilities in Apple operating systems, Windows Subsystem for Linux, the Linux kernel, Google security projects, Keycloak, libvirt, Docker BuildKit, Docker MCP Gateway, IBM ContextForge, Obot, and official Model Context Protocol SDKs.
 
 I have also authored security fixes accepted upstream into the **Linux kernel** and **libvirt**.
 
@@ -248,6 +248,21 @@ Reported:
 
 - **CVE-2026-53709** · Authentication failure allowing platform-administrator access in affected default configurations
 - **CVE-2026-53708** · DNS time-of-check/time-of-use weakness affecting SSRF protection
+- **CVE-2026-104877** · Root service URI exposure through insufficient isolation of registered Root resource information across administrative contexts
+
+### Obot
+
+Reported:
+
+- **CVE-2026-101063** · Authentication enforcement failure on MCP Registry API endpoints that could expose registry metadata without authentication
+- **CVE-2026-101064** · SSRF in remote MCP server registration that could let privileged users reach internal services and cloud metadata endpoints. CVSS v4.0 **8.3 High**.
+
+### Google Security Operations MCP Servers
+
+I am the credited reporter on two GitHub Security Advisories in Google's `google/mcp-security` repository, both rated **CVSS v3.1 8.6 High**.
+
+- **[GHSA-x37j-3fwr-mq32](https://github.com/google/mcp-security/security/advisories/GHSA-x37j-3fwr-mq32)** · `gti-mcp` · The `analyse_file` tool accepted an unrestricted local file path for upload. Fixed in 0.1.4.
+- **[GHSA-r65j-v823-w6mf](https://github.com/google/mcp-security/security/advisories/GHSA-r65j-v823-w6mf)** · `google-secops-mcp` · Tools accepted caller-supplied `project_id`, `customer_id`, `region`, and resource identifiers without pinning them to the operator's configuration or validating their format, so a client could override tenant settings or send requests to unintended endpoints. Fixed in 0.7.2.
 
 ### MCP Ecosystem
 
@@ -308,6 +323,8 @@ Red Hat assigned **CVSS v3.1 5.5 Medium**.
 | **Red Hat / Keycloak** | CVE-2026-82968 · CVE-2026-92358 |
 | **Red Hat / libvirt** | CVE-2026-63622 · CVE-2026-63623 |
 | **Linux Kernel** | CVE-2026-90048 · CVE-2026-64339 · CVE-2026-68326 · CVE-2026-68402 |
+| **Google / mcp-security** | GHSA-x37j-3fwr-mq32 · GHSA-r65j-v823-w6mf |
+| **VideoLAN** | [VLC 3.0.24 security bulletin](https://www.videolan.org/security/sb-vlc3024.html) · 5 issues |
 | **IPA** | 7 vulnerability acknowledgements |
 
 Other responsible disclosure acknowledgements include **Rakuten, Mercari, BANDAI NAMCO, Sky, Neo4j, MISP Project, SBI Holdings, Seven Bank, Yahoo Japan, Keysight, Lumen, Clarivate**, and others.
@@ -330,6 +347,11 @@ Other responsible disclosure acknowledgements include **Rakuten, Mercari, BANDAI
 ---
 
 ## Speaking and Writing
+
+### Upcoming Talks
+
+- **SECCON 15 OpenConference** · Tokyo · February 2027
+- **SO-CON 2027** · Arlington, Virginia · April 2027
 
 ### Security Management Conference 2026 Summer
 
