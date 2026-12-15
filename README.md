@@ -102,6 +102,7 @@ My other Apple-credited findings include:
 
 - **CVE-2026-43677** · WebDAV heap out-of-bounds write
 - **CVE-2026-43806** · `mDNSResponder` memory-safety issue
+- **CVE-2026-113998** · HFS out-of-bounds read, sole credit ([write-up](https://gikaku.net/2026/12/15/cve-2026-113998/))
 
 [Apple security advisory for CVE-2026-64704](https://support.apple.com/en-us/128067)
 
@@ -318,7 +319,7 @@ Red Hat assigned **CVSS v3.1 5.5 Medium**.
 |---|---|
 | **Microsoft Security Response Center** | HE WEI · 2027 Special Mention · CVE-2026-85879 |
 | **Google Bug Hunters** | Leaderboard |
-| **Apple Security** | CVE-2026-64704 · CVE-2026-65374 · CVE-2026-43677 · CVE-2026-43806 · CVE-2026-86942 |
+| **Apple Security** | CVE-2026-64704 · CVE-2026-65374 · CVE-2026-43677 · CVE-2026-43806 · CVE-2026-86942 · CVE-2026-113998 |
 | **Docker / BuildKit** | CVE-2026-93316 · CVE-2026-93317 |
 | **Red Hat / Keycloak** | CVE-2026-82968 · CVE-2026-92358 |
 | **Red Hat / libvirt** | CVE-2026-63622 · CVE-2026-63623 |
