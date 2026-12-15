@@ -351,6 +351,7 @@ Other responsible disclosure acknowledgements include **Rakuten, Mercari, BANDAI
 ### Upcoming Talks
 
 - **SECCON 15 OpenConference** · Tokyo · February 2027
+- **Black Hat Asia 2027 Briefings** · Singapore · March 2027
 - **SO-CON 2027** · Arlington, Virginia · April 2027
 
 ### Security Management Conference 2026 Summer
