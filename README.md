@@ -1,88 +1,57 @@
 <h1 align="center">HE WEI（ギカク / Gikaku）</h1>
 
 <p align="center">
-  <strong>Red Teaming · Vulnerability Research · Cloud & Identity Security</strong>
+  <b>Red Team Analyst at Sophos Counter Threat Unit (Adversary Group)</b><br/>
+  Red Teaming · Vulnerability Research · Cloud & Identity Security
 </p>
 
 <p align="center">
-  <a href="https://gikaku.net"><img src="https://img.shields.io/badge/Blog-gikaku.net-21759B?style=flat-square&logo=wordpress&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/CVEs-50%2B-DD0000?style=flat-square"/>
-  <br/>
-  <img src="https://img.shields.io/badge/MSRC-2027_Special_Mention-0078D4?style=flat-square&logo=microsoft&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google-Bug_Hunters_Leaderboard-4285F4?style=flat-square&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apple-Security_Acknowledgements-000000?style=flat-square&logo=apple&logoColor=white"/>
-  <br/>
-  <img alt="CRTO" src="https://img.shields.io/badge/CRTO-5B21B6?style=flat-square"/>
-  <img alt="OSEP" src="https://img.shields.io/badge/OSEP-C72C42?style=flat-square"/>
-  <img alt="OSWE" src="https://img.shields.io/badge/OSWE-C72C42?style=flat-square"/>
-  <img alt="OSCP" src="https://img.shields.io/badge/OSCP-C72C42?style=flat-square"/>
-  <img alt="OSWP" src="https://img.shields.io/badge/OSWP-C72C42?style=flat-square"/>
-  <img alt="CARTP" src="https://img.shields.io/badge/CARTP-0078D4?style=flat-square"/>
-  <img alt="AWS Certified Security - Specialty" src="https://img.shields.io/badge/AWS-Security_Specialty-232F3E?style=flat-square&amp;logo=amazonaws&amp;logoColor=FF9900"/>
+  <a href="https://gikaku.net"><img src="https://img.shields.io/badge/Blog-gikaku.net-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog: gikaku.net"/></a>
+  <a href="https://gikaku.net/cve-list/"><img src="https://img.shields.io/badge/CVEs-60%2B-DD0000?style=for-the-badge" alt="CVEs: 60+"/></a>
+  <a href="https://www.linkedin.com/in/gikaku/"><img src="https://img.shields.io/badge/LinkedIn-gikaku-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: gikaku"/></a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/MSRC-2027_Special_Mention-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="MSRC 2027 Special Mention"/>
+  <img src="https://img.shields.io/badge/Google-Bug_Hunters_Leaderboard-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Bug Hunters Leaderboard"/>
+  <img src="https://img.shields.io/badge/Apple-Security_Acknowledgements-000000?style=flat-square&logo=apple&logoColor=white" alt="Apple Security Acknowledgements"/>
 </p>
 
----
+I am a Japan-based **Red Team Analyst at Sophos**, working within the **Sophos Counter Threat Unit (CTU™) Adversary Group (SwAG)**. My client work is threat-led penetration testing, adversary simulation and full-scope red team engagements for enterprise clients in Japan and internationally.
 
-## About
+Alongside that I do independent vulnerability research, which has led to **60+ assigned CVEs** in software from Apple, Microsoft, Google, Docker, Red Hat and IBM and in the Linux kernel. I also authored security fixes accepted upstream into the Linux kernel and libvirt.
 
-I am a Japan-based **Red Team Analyst at Sophos**, working within the **Sophos Counter Threat Unit (CTU™) Adversary Group (SwAG)**.
-
-My professional work includes threat-led penetration testing, adversary simulation, and full-scope red team engagements for enterprise clients in Japan and internationally.
-
-I work across Active Directory, hybrid identity, Azure and Microsoft Entra ID, AWS, OCI, initial access, phishing simulation, C2 infrastructure, privilege escalation, lateral movement, EDR/XDR evasion, Web and API security, source code review, and exploit development.
-
-Alongside client work, I conduct independent vulnerability research across **macOS, Windows Subsystem for Linux, the Linux kernel, virtualization, identity systems, cloud security, container build systems, and AI infrastructure**.
-
-My research has contributed to **50+ assigned CVEs**, including vulnerabilities in Apple operating systems, Windows Subsystem for Linux, the Linux kernel, Google security projects, Keycloak, libvirt, Docker BuildKit, Docker MCP Gateway, IBM ContextForge, Obot, and official Model Context Protocol SDKs.
-
-I have also authored security fixes accepted upstream into the **Linux kernel** and **libvirt**.
-
-My research tends to revolve around one question:
+In 2027 I am speaking at SECCON 15 OpenConference, **Black Hat Asia 2027 Briefings** and SO-CON 2027.
 
 > **What does a system trust, and what happens when that trust crosses the wrong boundary?**
 
 Technical write-ups and research notes are published at [gikaku.net](https://gikaku.net).
 
----
+## Featured vulnerability research
 
-## Professional Focus
+| Project | CVE | Finding | CVSS |
+|---|---|---|---|
+| **Apple macOS SMB** | [CVE&#8209;2026&#8209;64704](https://www.cve.org/CVERecord?id=CVE-2026-64704) | Type confusion in the macOS SMB implementation. | **9.8**&nbsp;Critical<br/><sub>CVSS&nbsp;v3.1</sub> |
+| **Apple macOS WebDAV** | [CVE&#8209;2026&#8209;65374](https://www.cve.org/CVERecord?id=CVE-2026-65374) | Memory corruption reachable from a malicious WebDAV server. Apple's stated impact is code execution. | **8.8**&nbsp;High<br/><sub>CVSS&nbsp;v3.1</sub> |
+| **Apple Heimdal** | [CVE&#8209;2026&#8209;86942](https://support.apple.com/en-us/149522) | Out-of-bounds read, fixed in macOS and iOS 26.7.2. Sole credited researcher. |  |
+| **Windows Subsystem for Linux** | [CVE&#8209;2026&#8209;85879](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85879) | Local privilege escalation through a junction race in `ILxssUserSession::MoveDistribution`. | **7.0**&nbsp;Important<br/><sub>CVSS&nbsp;v3.1</sub> |
+| **Linux kernel NTFS3** | [CVE&#8209;2026&#8209;90048](https://www.cve.org/CVERecord?id=CVE-2026-90048) | Slab out-of-bounds write in `ni_create_attr_list()`. Reproduced under KASAN, fix accepted upstream. |  |
+| **Google Cloud MCP Toolbox** | [CVE&#8209;2026&#8209;93328](https://www.cve.org/CVERecord?id=CVE-2026-93328) | Missing authorization and path traversal in the `cloud-storage` source. Arbitrary host file read and write. Sole credited reporter. | **9.3**&nbsp;Critical<br/><sub>CVSS&nbsp;v4.0</sub> |
+| **Google mcp-toolbox-sdk-python** | [CVE&#8209;2026&#8209;19202](https://www.cve.org/CVERecord?id=CVE-2026-19202) | An audience-unaware token cache let a valid Google ID token reach the wrong service. | **9.1**&nbsp;Critical<br/><sub>CVSS&nbsp;v4.0</sub> |
+| **IBM ContextForge** | [CVE&#8209;2026&#8209;53709](https://www.cve.org/CVERecord?id=CVE-2026-53709) | Unauthenticated platform-administrator access in affected default configurations. | **9.8**&nbsp;Critical<br/><sub>CVSS&nbsp;v3.1</sub> |
+| **Docker MCP Gateway** | [CVE&#8209;2026&#8209;76092](https://www.cve.org/CVERecord?id=CVE-2026-76092) | Authentication enforcement failure in the gateway execution path. | **9.2**&nbsp;Critical<br/><sub>CVSS&nbsp;v4.0</sub> |
+| **Docker BuildKit** | [CVE&#8209;2026&#8209;93316](https://github.com/moby/buildkit/security/advisories/GHSA-r456-g3gm-cvxf) | A crafted build could panic `buildkitd` when CDI support was disabled. | **7.1**&nbsp;High<br/><sub>CVSS&nbsp;v4.0</sub> |
+| **Docker BuildKit** | [CVE&#8209;2026&#8209;93317](https://github.com/moby/buildkit/security/advisories/GHSA-p3rc-w3hc-pqvv) | Unverified blob content cached under a claimed digest and reused by later builds. | **5.9**&nbsp;Medium<br/><sub>CVSS&nbsp;v4.0</sub> |
+| **libvirt** | [CVE&#8209;2026&#8209;63622](https://www.cve.org/CVERecord?id=CVE-2026-63622) | A confined `swtpm` process could influence ownership operations of the privileged daemon. Fix accepted upstream. | **7.8**&nbsp;High<br/><sub>CVSS&nbsp;v3.1</sub> |
+| **Keycloak** | [CVE&#8209;2026&#8209;92358](https://www.cve.org/CVERecord?id=CVE-2026-92358) | A residual account-link proof could silently restore a removed external identity link. | **6.4**&nbsp;Medium<br/><sub>CVSS&nbsp;v3.1</sub> |
+| **Official MCP Java SDK** | [CVE&#8209;2026&#8209;108395](https://github.com/modelcontextprotocol/java-sdk/security/advisories/GHSA-4x8c-5vv7-973f) | Unbounded HTTP request-body reads leading to remote heap exhaustion. Shared advisory credit. | **7.5**&nbsp;High<br/><sub>CVSS&nbsp;v3.1</sub> |
 
-| Red Team | Cloud & Identity | Vulnerability Research |
-|---|---|---|
-| TLPT / Threat-Led PT | Azure / Entra ID | Source code review |
-| Adversary simulation | AWS | Native code |
-| Active Directory | OCI | macOS |
-| Initial access / phishing | GCP research | Linux kernel |
-| C2 infrastructure | IAM privilege escalation | Virtualization / libvirt |
-| Privilege escalation | Credential and token abuse | Container / build security |
-| Lateral movement | Hybrid identity | Identity systems |
-| EDR/XDR evasion | Cloud attack paths | MCP / AI infrastructure |
-| Web / API security | Workload identity | PoC development |
+The complete list is at [gikaku.net/cve-list](https://gikaku.net/cve-list/).
 
----
+## Research notes
 
-## Featured Vulnerability Research
-
-| CVE | Project | Research |
-|---|---|---|
-| **[CVE-2026-86942](https://support.apple.com/en-us/149522)** | **Apple Heimdal** | Independently reported out-of-bounds read that could allow an app to cause a denial-of-service. Apple lists me as the sole credited researcher. |
-| **[CVE-2026-93328](https://www.cve.org/CVERecord?id=CVE-2026-93328)** | **Google Cloud MCP Toolbox** | Missing authorization and path traversal in the `cloud-storage` source allowed arbitrary host file read and write. Google Cloud lists me as the sole credited reporter and assigns **CVSS v4.0 9.3 Critical**. |
-| **[CVE-2026-108395](https://github.com/modelcontextprotocol/java-sdk/security/advisories/GHSA-4x8c-5vv7-973f)** | **Official MCP Java SDK** | Independently reported unbounded HTTP request-body reads leading to remote heap exhaustion. Shared advisory credit with other reporters. **CVSS v3.1 7.5 High**. |
-| **CVE-2026-64704** | **Apple macOS SMB** | Type confusion in the macOS SMB implementation. Apple credits me alongside Cisco Talos, Calif.io, and other researchers. CISA-ADP assigned CVSS v3.1 **9.8 Critical**. |
-| **CVE-2026-65374** | **Apple macOS WebDAV** | Memory corruption reachable through a malicious WebDAV server. Apple's published impact states that exploitation may result in **code execution**. CISA-ADP assigned CVSS v3.1 **8.8 High**. |
-| **[CVE-2026-85879](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85879)** | **Windows Subsystem for Linux** | Local privilege escalation in `ILxssUserSession::MoveDistribution`. A junction race redirected a privileged owner-repair open to an existing protected file. MSRC assigned **CVSS v3.1 7.0 Important**. |
-| **CVE-2026-90048** | **Linux Kernel NTFS3** | Slab out-of-bounds write in `ni_create_attr_list()`. I discovered the issue, reproduced the heap corruption under KASAN, and authored the fix accepted upstream. |
-| **CVE-2026-19202** | **Google mcp-toolbox-sdk-python** | Cross-audience Google ID token reuse caused by an audience-unaware token cache. Assigned CVSS v4.0 **9.1 Critical**. |
-| **CVE-2026-53709** | **IBM ContextForge** | Authentication failure that could permit unauthenticated platform-administrator access in affected default configurations. CVSS v3.1 **9.8 Critical**. |
-| **CVE-2026-76092** | **Docker MCP Gateway** | Authentication enforcement failure in the gateway execution path. CVSS v4.0 **9.2 Critical**. |
-| **CVE-2026-93316** | **Docker BuildKit** | A specially constructed build could trigger a `buildkitd` panic when CDI support was disabled, affecting daemon availability. CVSS v4.0 **7.1 High**. |
-| **CVE-2026-93317** | **Docker BuildKit** | Unverified blob content could be cached under an attacker-controlled claimed digest and later reused by another build, compromising build-input integrity. CVSS v4.0 **5.9 Medium**. |
-| **CVE-2026-63622** | **libvirt** | Host-side privilege boundary issue involving `swtpm` state handling and privileged filesystem ownership operations. CVSS v3.1 **7.8 High**. |
-| **CVE-2026-92358** | **Keycloak** | Residual account-link proof could be reused to silently re-establish a removed external identity link. CVSS v3.1 **6.4 Medium**. |
-
----
-
-## Apple Security Research
+<details>
+<summary><b>Apple platforms</b>: SMB, WebDAV, Heimdal, HFS, mDNSResponder</summary>
+<br/>
 
 ### CVE-2026-64704 · SMB Type Confusion
 
@@ -118,9 +87,11 @@ Those advisories list **He Wei (ギカク)** as the sole researcher credited for
 
 [Apple macOS security advisory](https://support.apple.com/en-us/149522) · [Apple iOS and iPadOS security advisory](https://support.apple.com/en-us/149227)
 
----
+</details>
 
-## Linux Kernel Research
+<details>
+<summary><b>Linux kernel</b>: NTFS3, usbio, mwifiex, cfg80211</summary>
+<br/>
 
 ### CVE-2026-90048 · NTFS3 Slab Out-of-Bounds Write
 
@@ -142,9 +113,11 @@ Other Linux kernel findings for which I authored upstream fixes include:
 
 [Upstream Linux kernel fix](https://github.com/torvalds/linux/commit/7c4841e2a62794a3bab7c1ff0540580f387e377f)
 
----
+</details>
 
-## Windows Subsystem for Linux Research
+<details>
+<summary><b>Windows Subsystem for Linux</b>: MoveDistribution privilege escalation</summary>
+<br/>
 
 ### CVE-2026-85879 · MoveDistribution Local Privilege Escalation
 
@@ -160,9 +133,11 @@ MSRC credited my report under **CVE-2026-85879** alongside vurmusum and rated th
 
 [MSRC advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85879)
 
----
+</details>
 
-## Docker BuildKit Research
+<details>
+<summary><b>Docker BuildKit</b>: daemon availability, build-input integrity</summary>
+<br/>
 
 ### CVE-2026-93316 · BuildKit Daemon Panic
 
@@ -188,9 +163,11 @@ Docker assigned the vulnerability **CVSS v4.0 5.9 Medium** and credits **He Wei*
 
 [GitHub Security Advisory](https://github.com/moby/buildkit/security/advisories/GHSA-p3rc-w3hc-pqvv)
 
----
+</details>
 
-## Cloud and Identity Research
+<details>
+<summary><b>Cloud and identity</b>: Google ID tokens, Keycloak account linking</summary>
+<br/>
 
 ### CVE-2026-19202 · Cross-Audience Google ID Token Reuse
 
@@ -215,9 +192,11 @@ Both were assigned **CVSS v3.1 6.4** by Red Hat.
 
 These findings examine whether an identity proof remains valid only for the identity, account, session, and authentication stage for which it was originally created.
 
----
+</details>
 
-## MCP and AI Infrastructure
+<details>
+<summary><b>MCP and AI infrastructure</b>: Google, Docker, IBM, Obot, official MCP SDKs</summary>
+<br/>
 
 I have conducted extensive vulnerability research into the Model Context Protocol ecosystem and the security boundaries created when AI systems interact with tools, credentials, local resources, and remote services.
 
@@ -291,9 +270,11 @@ Representative findings include:
 
 `CVE-2026-52869` · `CVE-2026-63658` · `CVE-2026-63118` · `CVE-2026-63128` · `CVE-2026-67430` · `CVE-2026-67432` · `CVE-2026-48529` · `CVE-2026-16328` · `CVE-2026-53957` · `CVE-2026-44968` · `CVE-2026-44969` · `CVE-2026-44970`
 
----
+</details>
 
-## Virtualization Research
+<details>
+<summary><b>Virtualization</b>: libvirt</summary>
+<br/>
 
 I reported two vulnerabilities in **libvirt** and authored fixes accepted upstream.
 
@@ -311,7 +292,27 @@ A temporary file-permission window during storage-volume cloning and conversion 
 
 Red Hat assigned **CVSS v3.1 5.5 Medium**.
 
----
+</details>
+
+## Focus
+
+<table>
+<tr><td><b>Red&nbsp;team</b></td><td>TLPT, adversary simulation, Active Directory, initial access and phishing, C2 infrastructure, privilege escalation, lateral movement, EDR/XDR evasion, web and API security</td></tr>
+<tr><td><b>Cloud&nbsp;and&nbsp;identity</b></td><td>Azure and Entra ID, AWS, OCI, GCP research, IAM privilege escalation, credential and token abuse, hybrid identity, cloud attack paths, workload identity</td></tr>
+<tr><td><b>Vulnerability&nbsp;research</b></td><td>Source code review, native code, macOS, Linux kernel, virtualization and libvirt, container and build security, identity systems, MCP and AI infrastructure, PoC development</td></tr>
+</table>
+
+## Speaking and writing
+
+| When | Conference | Where |
+|---|---|---|
+| February 2027 | **SECCON 15 OpenConference** | Tokyo |
+| March 2027 | **Black Hat Asia 2027 Briefings** | Singapore |
+| April 2027 | **SO-CON 2027** | Arlington, Virginia |
+
+Earlier talk: [Security Management Conference 2026 Summer](https://www.sbbit.jp/eventinfo/security-management-online), *The Code We Trust Most Is the Code We Scrutinize Least: A Real-World CVE Exposes a Blind Spot in AI Agent Integration (MCP)*.
+
+On the Sophos blog: [In code we trust? Why the most trusted software receives the least scrutiny.](https://www.sophos.com/en-us/blog/sophos-trusted-code) It covers source review, variant hunting, patch-gap analysis and coordinated vulnerability disclosure.
 
 ## Recognition
 
@@ -330,11 +331,21 @@ Red Hat assigned **CVSS v3.1 5.5 Medium**.
 
 Other responsible disclosure acknowledgements include **Rakuten, Mercari, BANDAI NAMCO, Sky, Neo4j, MISP Project, SBI Holdings, Seven Bank, Yahoo Japan, Keysight, Lumen, Clarivate**, and others.
 
----
-
 ## Certifications
 
-**CRTO · OSEP · OSWE · OSCP · OSWP · CARTP · PNPT · AWS Certified Security - Specialty**
+<img src="oscp.svg" height="76" alt="OSCP"/>&nbsp;
+<img src="osep.png" height="76" alt="OSEP"/>&nbsp;
+<img src="oswe.svg" height="76" alt="OSWE"/>&nbsp;
+<img src="oswp.png" height="76" alt="OSWP"/>&nbsp;
+<img src="CARTP.png" height="76" alt="CARTP"/>&nbsp;
+<img src="pnpt.png" height="76" alt="PNPT"/>&nbsp;
+<img src="aws-certified-security-specialty.png" height="76" alt="AWS Certified Security - Specialty"/>
+
+**CRTO, OSEP, OSWE, OSCP, OSWP, CARTP, PNPT, AWS Certified Security - Specialty**
+
+<details>
+<summary>Full names and issuers</summary>
+<br/>
 
 - **Certified Red Team Operator (CRTO)** · Zero-Point Security
 - **OffSec Experienced Penetration Tester (OSEP)** · OffSec
@@ -345,46 +356,4 @@ Other responsible disclosure acknowledgements include **Rakuten, Mercari, BANDAI
 - **Practical Network Penetration Tester (PNPT)** · TCM Security
 - **AWS Certified Security - Specialty** · Amazon Web Services
 
----
-
-## Speaking and Writing
-
-### Upcoming Talks
-
-- **SECCON 15 OpenConference** · Tokyo · February 2027
-- **Black Hat Asia 2027 Briefings** · Singapore · March 2027
-- **SO-CON 2027** · Arlington, Virginia · April 2027
-
-### Security Management Conference 2026 Summer
-
-[**The Code We Trust Most Is the Code We Scrutinize Least: A Real-World CVE Exposes a Blind Spot in AI Agent Integration (MCP)**](https://www.sbbit.jp/eventinfo/security-management-online)
-
-A talk on a disclosed MCP authorization vulnerability and the attack paths introduced when trusted AI integrations connect to enterprise systems.
-
-### Sophos Research
-
-[**In code we trust? Why the most trusted software receives the least scrutiny.**](https://www.sophos.com/en-us/blog/sophos-trusted-code)
-
-Research on source review, variant hunting, patch-gap analysis, and coordinated vulnerability disclosure.
-
----
-
-## Current Focus
-
-| Area | Current Work |
-|---|---|
-| Red Team | TLPT · Active Directory · Initial access · C2 · EDR/XDR evasion |
-| Cloud | GCP · Azure / Entra ID · AWS · OCI · IAM · Cloud attack paths |
-| Identity | Authentication · Federation · Credentials · Token boundaries |
-| Systems | macOS · Windows / WSL · Linux kernel · libvirt · Native code |
-| Containers | BuildKit · Build integrity · Container security boundaries |
-| MCP / AI | MCP servers · SDKs · Authentication · Authorization · Isolation |
-| Research | Source code review · Dynamic analysis · Patch analysis · PoC development |
-| Sharing | Vulnerability write-ups · Conference talks · Coordinated disclosure |
-
----
-
-<p align="center">
-  <strong>Technical write-ups and research notes</strong><br>
-  <a href="https://gikaku.net">gikaku.net</a>
-</p>
+</details>
