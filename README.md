@@ -5,14 +5,21 @@
   Red Teaming · Vulnerability Research · Cloud & Identity Security
 </p>
 
-<p align="center"><b>Speaking in 2027</b></p>
+<p align="center">
+  <a href="https://blackhat.com/asia/briefings/schedule/"><img src="blackhat-logo.webp" width="420" alt="Black Hat"/></a>
+</p>
+
+<h3 align="center">Speaking at Black Hat Asia 2027 Briefings</h3>
+
+<p align="center">Singapore, March 2027</p>
+
+<p align="center"><b>Also speaking in 2027</b></p>
 
 <div align="center">
 <table>
 <tr>
-<td align="center"><a href="https://www.seccon.jp/15/seccon_conference/open_conference_en.html"><img src="seccon-logo.webp" width="230" alt="SECCON 15 OpenConference"/></a><br/><b>SECCON 15 OpenConference</b><br/><sub>Tokyo, February 2027</sub></td>
-<td align="center"><a href="https://blackhat.com/asia/briefings/schedule/"><img src="blackhat-logo.webp" width="230" alt="Black Hat"/></a><br/><b>Black Hat Asia 2027 Briefings</b><br/><sub>Singapore, March 2027</sub></td>
-<td align="center"><a href="https://socon.specterops.io/"><img src="socon-logo.webp" width="230" alt="SO-CON 2027"/></a><br/><b>SO-CON 2027</b><br/><sub>Arlington, Virginia, April 2027</sub></td>
+<td align="center"><a href="https://socon.specterops.io/"><img src="socon-logo.webp" width="190" alt="SO-CON 2027"/></a><br/><b>SO-CON 2027</b><br/><sub>Arlington, Virginia, April 2027</sub></td>
+<td align="center"><a href="https://www.seccon.jp/15/seccon_conference/open_conference_en.html"><img src="seccon-logo.webp" width="190" alt="SECCON 15 OpenConference"/></a><br/><b>SECCON 15 OpenConference</b><br/><sub>Tokyo, February 2027</sub></td>
 </tr>
 </table>
 </div>
