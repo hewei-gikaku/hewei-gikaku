@@ -5,6 +5,18 @@
   Red Teaming · Vulnerability Research · Cloud & Identity Security
 </p>
 
+<p align="center"><b>Speaking in 2027</b></p>
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><a href="https://www.seccon.jp/15/seccon_conference/open_conference_en.html"><img src="seccon-logo.webp" width="230" alt="SECCON 15 OpenConference"/></a><br/><b>SECCON 15 OpenConference</b><br/><sub>Tokyo, February 2027</sub></td>
+<td align="center"><a href="https://blackhat.com/asia/briefings/schedule/"><img src="blackhat-logo.webp" width="230" alt="Black Hat"/></a><br/><b>Black Hat Asia 2027 Briefings</b><br/><sub>Singapore, March 2027</sub></td>
+<td align="center"><a href="https://socon.specterops.io/"><img src="socon-logo.webp" width="230" alt="SO-CON 2027"/></a><br/><b>SO-CON 2027</b><br/><sub>Arlington, Virginia, April 2027</sub></td>
+</tr>
+</table>
+</div>
+
 <p align="center">
   <a href="https://gikaku.net"><img src="https://img.shields.io/badge/Blog-gikaku.net-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog: gikaku.net"/></a>
   <a href="https://gikaku.net/cve-list/"><img src="https://img.shields.io/badge/CVEs-60%2B-DD0000?style=for-the-badge" alt="CVEs: 60+"/></a>
@@ -20,11 +32,22 @@ I am a Japan-based **Red Team Analyst at Sophos**, working within the **Sophos C
 
 Alongside that I do independent vulnerability research, which has led to **60+ assigned CVEs** in software from Apple, Microsoft, Google, Docker, Red Hat and IBM and in the Linux kernel. I also authored security fixes accepted upstream into the Linux kernel and libvirt.
 
-In 2027 I am speaking at SECCON 15 OpenConference, **Black Hat Asia 2027 Briefings** and SO-CON 2027.
+In March 2027 I am speaking at **Black Hat Asia 2027 Briefings** in Singapore. I am also speaking at SECCON 15 OpenConference in Tokyo and SO-CON 2027 in Arlington, Virginia.
 
 > **What does a system trust, and what happens when that trust crosses the wrong boundary?**
 
 Technical write-ups and research notes are published at [gikaku.net](https://gikaku.net).
+
+## Speaking and writing
+
+| When | Conference | Where |
+|---|---|---|
+| April 2027 | **SO-CON 2027** | Arlington, Virginia |
+| March 2027 | **Black Hat Asia 2027 Briefings** | Singapore |
+| February 2027 | **SECCON 15 OpenConference** | Tokyo |
+| August 2026 | **[Security Management Conference 2026 Summer](https://www.sbbit.jp/eventinfo/security-management-online)**<br/>*The Code We Trust Most Is the Code We Scrutinize Least: A Real-World CVE Exposes a Blind Spot in AI Agent Integration (MCP)* | Online |
+
+On the Sophos blog: [In code we trust? Why the most trusted software receives the least scrutiny.](https://www.sophos.com/en-us/blog/sophos-trusted-code) It covers source review, variant hunting, patch-gap analysis and coordinated vulnerability disclosure.
 
 ## Certifications
 
@@ -52,17 +75,6 @@ Technical write-ups and research notes are published at [gikaku.net](https://gik
 - **AWS Certified Security - Specialty** · Amazon Web Services
 
 </details>
-
-## Speaking and writing
-
-| When | Conference | Where |
-|---|---|---|
-| April 2027 | **SO-CON 2027** | Arlington, Virginia |
-| March 2027 | **Black Hat Asia 2027 Briefings** | Singapore |
-| February 2027 | **SECCON 15 OpenConference** | Tokyo |
-| August 2026 | **[Security Management Conference 2026 Summer](https://www.sbbit.jp/eventinfo/security-management-online)**<br/>*The Code We Trust Most Is the Code We Scrutinize Least: A Real-World CVE Exposes a Blind Spot in AI Agent Integration (MCP)* | Online |
-
-On the Sophos blog: [In code we trust? Why the most trusted software receives the least scrutiny.](https://www.sophos.com/en-us/blog/sophos-trusted-code) It covers source review, variant hunting, patch-gap analysis and coordinated vulnerability disclosure.
 
 ## Red team research and writing
 
